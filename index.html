@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feliz Día del Padre</title>
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        background-color: #f3f4f6;
+        padding: 0;
+        overflow: hidden;
+        height: 100vh;
+        margin: 0;
+    }
+    .contenedor{
+        display: flex;
+        height: 100vh;
+        width: 100%;
+        align-items: center;
+        justify-content: space-between;  
+    }
+    .lado{
+        flex: 1;
+        height: 100%;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+    }
+    .izquierdo{
+        background-image: url("fondo1.jpeg");
+    }
+    .derecho{
+        background-image: url("fondo2.jpeg");
+    }
+
+    .card{
+        background: white;
+        width: 350px;
+        padding: 30px;
+        border-radius: 15px;
+        text-align: center;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        margin: 0 20px;
+        z-index: 10;
+    }
+
+    h1{
+        color: #1e3a8a;
+        margin-top: 0;
+    }
+
+    p{
+        color: #555;
+        font-size: 18px;
+        line-height: 1.5;
+    }
+
+    button{
+        background: #1e3a8a;
+        color: white;
+        border: none;
+        padding: 12px 24px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 16px;
+        font-weight: bold;
+        transition: background 0.3s ease;
+    }
+
+    button:hover{
+        background: #2563eb;
+    }
+
+    #mensaje{
+        margin-top: 15px;
+        font-weight: bold;
+        color: #d97706;
+        font-size: 16px;
+        line-height: 1.4;
+    }
+</style>
+</head>
+
+<body>
+<div class="contenedor">
+<div class="lado izquierdo"></div>
+
+<div class="card">
+    <h1>👨‍👧‍👦 Feliz Día del Padre</h1>
+
+    <p>
+        Gracias por tu amor, esfuerzo y dedicación.
+        Eres importante no lo olvides, abrazos a la distancia.
+    </p>
+
+    <button onclick="mostrarMensaje()">
+        Ver Sorpresa
+    </button>
+    <div id="mensaje"></div>
+</div>
+<div class="lado derecho"></div>
+    
+</div>
+
+
+<script>
+function mostrarMensaje() {
+    document.getElementById("mensaje").innerHTML =
+    "❤️ ¡Te queremos mucho, papá! Que tengas un día maravilloso. Con mucho cariño tus hijos! ❤️";
+}
+</script>
+
+</body>
+</html>
